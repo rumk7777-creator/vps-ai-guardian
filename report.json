@@ -1,0 +1,74 @@
+{
+  "system": {
+    "hostname": "mysec",
+    "os": "Linux",
+    "os_release": "5.15.0-204-generic",
+    "architecture": "x86_64"
+  },
+  "cpu": {
+    "logical_cores": 1,
+    "usage_percent": 14.3,
+    "load_avg": [
+      0.32,
+      0.32,
+      0.45
+    ]
+  },
+  "memory": {
+    "total_gb": 0.93,
+    "used_gb": 0.49,
+    "available_gb": 0.45,
+    "percent": 51.9
+  },
+  "disks": [
+    {
+      "device": "/dev/sda1",
+      "mountpoint": "/",
+      "fstype": "ext4",
+      "total_gb": 49.12,
+      "used_gb": 7.22,
+      "free_gb": 39.38,
+      "percent": 14.7
+    },
+    {
+      "device": "/dev/loop0",
+      "mountpoint": "/snap/core20/1587",
+      "fstype": "squashfs",
+      "total_gb": 0.06,
+      "used_gb": 0.06,
+      "free_gb": 0.0,
+      "percent": 100.0
+    },
+    {
+      "device": "/dev/loop1",
+      "mountpoint": "/snap/core20/3015",
+      "fstype": "squashfs",
+      "total_gb": 0.06,
+      "used_gb": 0.06,
+      "free_gb": 0.0,
+      "percent": 100.0
+    },
+    {
+      "device": "/dev/loop2",
+      "mountpoint": "/snap/lxd/22923",
+      "fstype": "squashfs",
+      "total_gb": 0.08,
+      "used_gb": 0.08,
+      "free_gb": 0.0,
+      "percent": 100.0
+    },
+    {
+      "device": "/dev/loop3",
+      "mountpoint": "/snap/snapd/28332",
+      "fstype": "squashfs",
+      "total_gb": 0.03,
+      "used_gb": 0.03,
+      "free_gb": 0.0,
+      "percent": 100.0
+    }
+  ],
+  "docker": {
+    "installed": true,
+    "running": true
+  }
+}
